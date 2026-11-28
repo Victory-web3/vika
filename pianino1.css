@@ -8,7 +8,6 @@
 
      }
 
-   
 
   img {
 
@@ -19,7 +18,6 @@
   margin-left: 10px;
 
      }
-
 
 
   body {
@@ -41,7 +39,6 @@ ol {
 }
 
 
-
 #leftHand {
 
   margin-right: -20px;
@@ -57,7 +54,6 @@ ol {
 }
 
 
-
 #audio {
 
   z-index: -1;
@@ -65,7 +61,6 @@ ol {
   background-color: transparent;
 
 }
-
 
 
 li {
@@ -97,13 +92,11 @@ li {
 }
 
 
-
 li:active {
 
   box-shadow: -1px 2px 3px #2a2a2a;
 
 }
-
 
 
 .black-key {
@@ -131,15 +124,6 @@ li:active {
 }
 
 
-
-
-
-
-
-
-
-
-
 .black-key:hover {
 
     color: FFF000;
@@ -155,14 +139,6 @@ li:active {
 }
 
 
-
-
-
-
-
-
-
-
 .white-key {
 
   margin: 0;
@@ -170,17 +146,11 @@ li:active {
 }
 
 
-
-
-
-
-
 #C {
 
   border-top-left-radius: 7px;
 
 }
-
 
 
 #B1 {
